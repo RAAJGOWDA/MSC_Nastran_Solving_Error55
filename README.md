@@ -1,1 +1,1 @@
-Sol. Thsoccurs when the wrong bdf file name is enetered in the include/ -dat file and given the NASTRAN run. Check the file name inside the include folder and eneter the valid file name to NASTRAN run the file.
+Sol. This occurs when the wrong bdf file name is enetered in the include/ -dat file and given the NASTRAN run. Check the file name inside the include folder and eneter the valid file name to NASTRAN run the file.
